@@ -793,7 +793,7 @@
 
     panel.innerHTML = `
             <div id="lab-helper-header" style="display:flex;justify-content:space-between;align-items:center;gap:8px;cursor:pointer;">
-                <b>Asklipios Lite 1.4.6</b>
+                <b>Asklipios 1.4.6</b>
                 <span id="lab-selected-count" style="font-weight:bold;font-size:12px;">
                     Επιλεγμένοι ασθενείς: 0/0
                 </span>
